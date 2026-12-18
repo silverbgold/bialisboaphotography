@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bia Lisboa Photography</title>
+  <meta name="description" content="Bia Lisboa Photography — weddings, portraits and events, captured with warmth and honesty." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header" id="top">
+    <a href="#top" class="logo">Bia Lisboa <span>Photography</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+    <nav class="site-nav">
+      <a href="#portfolio">Portfolio</a>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact" class="nav-cta">Book a session</a>
+    </nav>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="hero">
+    <div class="hero-media" style="background-image:url('https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=2000&q=80')"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="eyebrow">Weddings · Portraits · Events</p>
+      <h1>Moments that feel<br /><em>like you.</em></h1>
+      <p class="hero-sub">Honest, light-filled photographs of the people and days that matter most.</p>
+      <div class="hero-actions">
+        <a href="#portfolio" class="btn btn-light">View portfolio</a>
+        <a href="#contact" class="btn btn-outline-light">Get in touch</a>
+      </div>
+    </div>
+    <a href="#portfolio" class="scroll-hint" aria-label="Scroll down">Scroll</a>
+  </section>
+
+  <!-- ============ PORTFOLIO ============ -->
+  <section class="section portfolio" id="portfolio">
+    <div class="section-head">
+      <p class="eyebrow">Portfolio</p>
+      <h2>Selected work</h2>
+    </div>
+
+    <div class="filters" role="tablist">
+      <button class="filter active" data-filter="all">All</button>
+      <button class="filter" data-filter="weddings">Weddings</button>
+      <button class="filter" data-filter="portraits">Portraits</button>
+      <button class="filter" data-filter="events">Events</button>
+    </div>
+
+    <!-- Gallery items are generated from the list in script.js -->
+    <div class="gallery" id="gallery"></div>
+  </section>
+
+  <!-- ============ ABOUT ============ -->
+  <section class="section about" id="about">
+    <div class="about-grid">
+      <div class="about-image reveal">
+        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1000&q=80" alt="Portrait photograph" loading="lazy" />
+      </div>
+      <div class="about-text reveal">
+        <p class="eyebrow">About</p>
+        <h2>Hi, I'm Bia.</h2>
+        <p>
+          I'm a photographer who believes the best pictures happen in the in-between moments —
+          the laugh before the pose, the glance across the room, the quiet hand on a shoulder.
+        </p>
+        <p>
+          My approach is relaxed and unobtrusive. I'll guide you when you need it and step back when
+          you don't, so your photographs look and feel like the real you.
+        </p>
+        <p class="signature">Bia Lisboa</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="section services" id="services">
+    <div class="section-head">
+      <p class="eyebrow">Services</p>
+      <h2>How we can work together</h2>
+    </div>
+
+    <div class="cards">
+      <article class="card reveal">
+        <h3>Weddings</h3>
+        <p>Full-day or partial coverage, from getting ready to the last dance. Includes an online gallery of edited, high-resolution images.</p>
+        <ul>
+          <li>Engagement session option</li>
+          <li>Second photographer available</li>
+          <li>Heirloom album add-on</li>
+        </ul>
+        <a href="#contact" class="link-arrow">Enquire</a>
+      </article>
+
+      <article class="card reveal">
+        <h3>Portraits</h3>
+        <p>Individual, couple, family and personal-brand sessions — on location or in natural light. Relaxed, guided and fun.</p>
+        <ul>
+          <li>1–2 hour sessions</li>
+          <li>Outfit &amp; location guidance</li>
+          <li>Retouched final images</li>
+        </ul>
+        <a href="#contact" class="link-arrow">Enquire</a>
+      </article>
+
+      <article class="card reveal">
+        <h3>Events</h3>
+        <p>Birthdays, parties, launches and celebrations, documented candidly so you can be fully present on the day.</p>
+        <ul>
+          <li>Hourly coverage</li>
+          <li>Quick-turnaround previews</li>
+          <li>Private online gallery</li>
+        </ul>
+        <a href="#contact" class="link-arrow">Enquire</a>
+      </article>
+    </div>
+  </section>
+
+  <!-- ============ QUOTE BAND ============ -->
+  <section class="band">
+    <blockquote class="reveal">
+      “Photography is the art of noticing — and then holding on.”
+    </blockquote>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="section contact" id="contact">
+    <div class="contact-grid">
+      <div class="contact-intro reveal">
+        <p class="eyebrow">Contact</p>
+        <h2>Let's create something beautiful.</h2>
+        <p>Tell me a little about what you have in mind and I'll get back to you with availability and details.</p>
+        <ul class="contact-details">
+          <li><span>Email</span><a href="mailto:hello@bialisboaphotography.com">hello@bialisboaphotography.com</a></li>
+          <li><span>Instagram</span><a href="https://instagram.com/" target="_blank" rel="noopener">@bialisboaphotography</a></li>
+        </ul>
+      </div>
+
+      <!--
+        The form opens the visitor's email app with the details filled in.
+        To receive submissions directly, point `action` at a form service
+        (e.g. Formspree) and remove the JS handler in script.js.
+      -->
+      <form class="contact-form reveal" id="contact-form">
+        <div class="field-row">
+          <label>Name<input type="text" name="name" required /></label>
+          <label>Email<input type="email" name="email" required /></label>
+        </div>
+        <div class="field-row">
+          <label>Session type
+            <select name="type">
+              <option>Wedding</option>
+              <option>Portrait</option>
+              <option>Event</option>
+              <option>Something else</option>
+            </select>
+          </label>
+          <label>Date (if known)<input type="date" name="date" /></label>
+        </div>
+        <label>Message<textarea name="message" rows="5" required></textarea></label>
+        <button type="submit" class="btn btn-dark">Send enquiry</button>
+        <p class="form-note" id="form-note" aria-live="polite"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <a href="#top" class="logo">Bia Lisboa <span>Photography</span></a>
+    <p>&copy; <span id="year"></span> Bia Lisboa Photography. All rights reserved.</p>
+  </footer>
+
+  <!-- ============ LIGHTBOX ============ -->
+  <div class="lightbox" id="lightbox" aria-hidden="true">
+    <button class="lb-close" aria-label="Close">&times;</button>
+    <button class="lb-prev" aria-label="Previous">&#8249;</button>
+    <img src="" alt="" />
+    <button class="lb-next" aria-label="Next">&#8250;</button>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
