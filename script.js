@@ -1,23 +1,24 @@
 // ===== Portfolio photos =====
-// Replace these with your own images (e.g. "images/wedding-01.jpg").
-// category must be one of: weddings, portraits, events
-const unsplash = (id) => `https://images.unsplash.com/${id}?w=1200&q=80`;
-
+// Add or swap photos here. Put the files in the images/ folder.
+// category must match a filter button in index.html: weddings, maternity
 const photos = [
-  { src: unsplash("photo-1519741497674-611481863552"), category: "weddings",  alt: "Bride holding a bouquet in warm light" },
-  { src: unsplash("photo-1494790108377-be9c29b29330"), category: "portraits", alt: "Smiling woman in a red sweater" },
-  { src: unsplash("photo-1511285560929-80b456fea0bc"), category: "weddings",  alt: "Couple releasing balloons at their wedding" },
-  { src: unsplash("photo-1517841905240-472988babdf9"), category: "portraits", alt: "Woman in a denim jacket against a blue wall" },
-  { src: unsplash("photo-1529636798458-92182e662485"), category: "weddings",  alt: "Bridal bouquet held against the sky" },
-  { src: unsplash("photo-1492684223066-81342ee5ff30"), category: "events",    alt: "Confetti falling over a crowd" },
-  { src: unsplash("photo-1531746020798-e6953c6e8e04"), category: "portraits", alt: "Close portrait against a pink backdrop" },
-  { src: unsplash("photo-1465495976277-4387d4b0b4c6"), category: "weddings",  alt: "Couple's hands with wedding rings" },
-  { src: unsplash("photo-1504196606672-aef5c9cefc92"), category: "events",    alt: "Bunch of colourful balloons" },
-  { src: unsplash("photo-1500917293891-ef795e70e1f6"), category: "portraits", alt: "Woman with long wavy hair against a pink wall" },
-  { src: unsplash("photo-1606216794074-735e91aa2c92"), category: "weddings",  alt: "Newlyweds walking beneath palm trees" },
+  { src: "images/wedding-kiss.jpg",           category: "weddings",  alt: "Groom kissing the bride's forehead under the trees" },
+  { src: "images/maternity-couple.jpg",       category: "maternity", alt: "Expecting couple embracing by the lake" },
+  { src: "images/wedding-rings-exchange.jpg", category: "weddings",  alt: "Bride and groom exchanging rings at the altar" },
+  { src: "images/maternity-family.jpg",       category: "maternity", alt: "Family cuddling the baby bump by the water" },
+  { src: "images/wedding-aisle.jpg",          category: "weddings",  alt: "Bride walking down the garden aisle" },
+  { src: "images/maternity-heart.jpg",        category: "maternity", alt: "Hands forming a heart over the bump" },
+  { src: "images/wedding-rings.jpg",          category: "weddings",  alt: "Close-up of the couple's hands and gold wedding bands" },
+  { src: "images/maternity-umbrella.jpg",     category: "maternity", alt: "Couple laughing under a clear umbrella by the lake" },
+  { src: "images/wedding-dance.jpg",          category: "weddings",  alt: "Newlyweds dancing as family cheers" },
+  { src: "images/maternity-walk.jpg",         category: "maternity", alt: "Black-and-white photo of a family walking hand in hand through the woods" },
+  { src: "images/wedding-family.jpg",         category: "weddings",  alt: "Wedding family portrait in front of the floral arch" },
+  { src: "images/maternity-lakeside.jpg",     category: "maternity", alt: "Mother-to-be relaxing on a blanket by the lake" },
+  { src: "images/wedding-arrival.jpg",        category: "weddings",  alt: "Bride arriving on the arm of her escort" },
+  { src: "images/wedding-ring-bearer.jpg",    category: "weddings",  alt: "Little ring bearer carrying the ring pillow" },
 ];
 
-const labels = { weddings: "Wedding", portraits: "Portrait", events: "Event" };
+const labels = { weddings: "Wedding", maternity: "Maternity" };
 
 // ===== Build gallery =====
 const gallery = document.getElementById("gallery");
@@ -54,7 +55,7 @@ const visibleIndexes = () =>
 
 function openLightbox(i) {
   current = i;
-  lbImg.src = photos[i].src.replace("w=1200", "w=2000");
+  lbImg.src = photos[i].src;
   lbImg.alt = photos[i].alt;
   lightbox.classList.add("open");
   lightbox.setAttribute("aria-hidden", "false");

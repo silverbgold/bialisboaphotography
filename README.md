@@ -8,7 +8,7 @@ A static, single-page portfolio site: plain HTML, CSS and JavaScript, with no bu
 
 ## Customising
 - **Photos:** put your images in an `images/` folder and edit the `photos` list at the top of `script.js`.
-  The hero and About images are set in `index.html`. The current photos are free placeholder photos from Unsplash.
+  The hero and About images are set in `index.html`.
 - **Contact:** replace `hello@bialisboaphotography.com` and the Instagram link in `index.html` and `script.js`.
 - **Text:** edit the About and Services copy in `index.html`.
 

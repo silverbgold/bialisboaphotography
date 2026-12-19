@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Bia Lisboa Photography</title>
-  <meta name="description" content="Bia Lisboa Photography — weddings, portraits and events, captured with warmth and honesty." />
+  <meta name="description" content="Bia Lisboa Photography — weddings, maternity and family, captured with warmth and honesty." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet" />
@@ -28,18 +28,18 @@
 
   <!-- ============ HERO ============ -->
   <section class="hero">
-    <div class="hero-media" style="background-image:url('https://images.unsplash.com/photo-1606216794074-735e91aa2c92?w=2000&q=80')"></div>
-    <div class="hero-overlay"></div>
-    <div class="hero-content">
-      <p class="eyebrow">Weddings · Portraits · Events</p>
-      <h1>Moments that feel<br /><em>like you.</em></h1>
+    <div class="hero-text">
+      <p class="eyebrow">Weddings · Maternity · Family</p>
+      <h1>Moments that<br />feel <em>like you.</em></h1>
       <p class="hero-sub">Honest, light-filled photographs of the people and days that matter most.</p>
       <div class="hero-actions">
-        <a href="#portfolio" class="btn btn-light">View portfolio</a>
-        <a href="#contact" class="btn btn-outline-light">Get in touch</a>
+        <a href="#portfolio" class="btn btn-dark">View portfolio</a>
+        <a href="#contact" class="btn btn-outline-dark">Get in touch</a>
       </div>
     </div>
-    <a href="#portfolio" class="scroll-hint" aria-label="Scroll down">Scroll</a>
+    <div class="hero-photo">
+      <img src="images/wedding-kiss.jpg" alt="Groom kissing the bride's forehead under the trees" />
+    </div>
   </section>
 
   <!-- ============ PORTFOLIO ============ -->
@@ -52,8 +52,7 @@
     <div class="filters" role="tablist">
       <button class="filter active" data-filter="all">All</button>
       <button class="filter" data-filter="weddings">Weddings</button>
-      <button class="filter" data-filter="portraits">Portraits</button>
-      <button class="filter" data-filter="events">Events</button>
+      <button class="filter" data-filter="maternity">Maternity</button>
     </div>
 
     <!-- Gallery items are generated from the list in script.js -->
@@ -64,7 +63,7 @@
   <section class="section about" id="about">
     <div class="about-grid">
       <div class="about-image reveal">
-        <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?w=1000&q=80" alt="Portrait photograph" loading="lazy" />
+        <img src="images/maternity-walk.jpg" alt="Black-and-white photo of a family walking hand in hand through the woods" loading="lazy" />
       </div>
       <div class="about-text reveal">
         <p class="eyebrow">About</p>
@@ -102,10 +101,10 @@
       </article>
 
       <article class="card reveal">
-        <h3>Portraits</h3>
-        <p>Individual, couple, family and personal-brand sessions — on location or in natural light. Relaxed, guided and fun.</p>
+        <h3>Maternity</h3>
+        <p>Celebrate this season with relaxed, outdoor sessions for you, your partner and the little ones already waiting to meet the baby.</p>
         <ul>
-          <li>1–2 hour sessions</li>
+          <li>Couple &amp; family sessions</li>
           <li>Outfit &amp; location guidance</li>
           <li>Retouched final images</li>
         </ul>
@@ -113,8 +112,8 @@
       </article>
 
       <article class="card reveal">
-        <h3>Events</h3>
-        <p>Birthdays, parties, launches and celebrations, documented candidly so you can be fully present on the day.</p>
+        <h3>Family &amp; Events</h3>
+        <p>Family portraits, birthdays and celebrations, documented candidly so you can be fully present on the day.</p>
         <ul>
           <li>Hourly coverage</li>
           <li>Quick-turnaround previews</li>
@@ -159,8 +158,8 @@
           <label>Session type
             <select name="type">
               <option>Wedding</option>
-              <option>Portrait</option>
-              <option>Event</option>
+              <option>Maternity</option>
+              <option>Family / Event</option>
               <option>Something else</option>
             </select>
           </label>
