@@ -134,7 +134,7 @@ form.addEventListener("submit", (e) => {
   const d = Object.fromEntries(new FormData(form));
   const subject = `${d.type} enquiry from ${d.name}`;
   const body = `Name: ${d.name}\nEmail: ${d.email}\nSession: ${d.type}\nDate: ${d.date || "Not set"}\n\n${d.message}`;
-  window.location.href = `mailto:hello@bialisboaphotography.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  window.location.href = `mailto:bialisboasiq@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
   document.getElementById("form-note").textContent = "Thank you! Your email app should open with your message ready to send.";
 });
 

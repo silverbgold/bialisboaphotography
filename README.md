@@ -9,7 +9,7 @@ A static, single-page portfolio site: plain HTML, CSS and JavaScript, with no bu
 ## Customising
 - **Photos:** put your images in an `images/` folder and edit the `photos` list at the top of `script.js`.
   The hero and About images are set in `index.html`.
-- **Contact:** the email is in `index.html` and `script.js`; Instagram is @bialisboa.photo.
+- **Contact:** email bialisboasiq@gmail.com (in `index.html` and `script.js`); Instagram @bialisboa.photo (in `index.html`).
 - **Text:** edit the About and Services copy in `index.html`.
 
 To view it locally, open `index.html` in a browser. To publish it, any static host works (GitHub Pages, Netlify, etc.).
