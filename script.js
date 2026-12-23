@@ -1,30 +1,36 @@
 // ===== Portfolio photos =====
 // Add or swap photos here. Put the files in the images/ folder.
-// category must match a filter button in index.html: weddings, maternity, portraits
+// category must match a filter button in index.html: weddings, maternity, portraits, family
 const photos = [
   { src: "images/wedding-kiss.jpg",           category: "weddings",  alt: "Groom kissing the bride's forehead under the trees" },
   { src: "images/portrait-laugh.jpg",         category: "portraits", alt: "Gaby laughing among green leaves" },
   { src: "images/maternity-couple.jpg",       category: "maternity", alt: "Expecting couple embracing by the lake" },
   { src: "images/wedding-rings-exchange.jpg", category: "weddings",  alt: "Bride and groom exchanging rings at the altar" },
   { src: "images/maternity-family.jpg",       category: "maternity", alt: "Family cuddling the baby bump by the water" },
+  { src: "images/family-lakeside.jpg",        category: "family",    alt: "Family of three smiling on a blanket by the pond" },
   { src: "images/portrait-gazebo.jpg",        category: "portraits", alt: "Smiling portrait of Gaby in a white gazebo" },
   { src: "images/wedding-aisle.jpg",          category: "weddings",  alt: "Bride walking down the garden aisle" },
   { src: "images/maternity-heart.jpg",        category: "maternity", alt: "Hands forming a heart over the bump" },
+  { src: "images/family-cheek-kiss.jpg",      category: "family",    alt: "Husband kissing his wife on the cheek beside the water" },
   { src: "images/portrait-tree-peek.jpg",     category: "portraits", alt: "Gaby peeking out from behind a tree trunk" },
   { src: "images/wedding-rings.jpg",          category: "weddings",  alt: "Close-up of the couple's hands and gold wedding bands" },
   { src: "images/maternity-umbrella.jpg",     category: "maternity", alt: "Couple laughing under a clear umbrella by the lake" },
+  { src: "images/family-picnic.jpg",          category: "family",    alt: "Parents and son sitting together on the grass among flowers" },
   { src: "images/portrait-bench.jpg",         category: "portraits", alt: "Gaby relaxed on a park bench, smiling at the camera" },
   { src: "images/wedding-dance.jpg",          category: "weddings",  alt: "Newlyweds dancing as family cheers" },
   { src: "images/maternity-walk.jpg",         category: "maternity", alt: "Black-and-white photo of a family walking hand in hand through the woods" },
+  { src: "images/family-garden.jpg",          category: "family",    alt: "Family standing in front of pink flower beds" },
   { src: "images/portrait-tree-smile.jpg",    category: "portraits", alt: "Gaby leaning against a tree with a big smile" },
   { src: "images/wedding-family.jpg",         category: "weddings",  alt: "Wedding family portrait in front of the floral arch" },
   { src: "images/maternity-lakeside.jpg",     category: "maternity", alt: "Mother-to-be relaxing on a blanket by the lake" },
   { src: "images/wedding-arrival.jpg",        category: "weddings",  alt: "Bride arriving on the arm of her escort" },
+  { src: "images/family-pond-couple.jpg",     category: "family",    alt: "Couple holding hands and smiling at each other by the pond" },
   { src: "images/portrait-glance.jpg",        category: "portraits", alt: "Gaby glancing over her shoulder on a gazebo bench" },
   { src: "images/wedding-ring-bearer.jpg",    category: "weddings",  alt: "Little ring bearer carrying the ring pillow" },
+  { src: "images/family-hand-in-hand.jpg",    category: "family",    alt: "Couple holding hands among the garden flowers" },
 ];
 
-const labels = { weddings: "Wedding", maternity: "Maternity", portraits: "Portrait" };
+const labels = { weddings: "Wedding", maternity: "Maternity", portraits: "Portrait", family: "Family" };
 
 // ===== Build gallery =====
 const gallery = document.getElementById("gallery");
