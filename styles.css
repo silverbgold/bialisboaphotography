@@ -124,7 +124,7 @@ em { font-style: italic; }
 .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; }
 .hero-photo { position: relative; overflow: hidden; }
 .hero-photo img {
-  width: 100%; height: 100%; object-fit: cover; object-position: 45% 30%;
+  width: 100%; height: 100%; object-fit: cover; object-position: 50% 50%;
   transform: scale(1.06); animation: heroZoom 14s ease-out forwards;
 }
 @keyframes heroZoom { to { transform: scale(1); } }
