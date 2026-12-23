@@ -1,6 +1,6 @@
 # Instagram posts for Bia Lisboa Photography
 
-Five posts, 1080 × 1350 (Instagram's 4:5 portrait size). Each caption comes in English and Portuguese, so Bia can post either one or both.
+Six posts, 1080 × 1350 (Instagram's 4:5 portrait size). Each caption comes in English and Portuguese, so Bia can post either one or both.
 The families in these photos have given permission for them to be shared. Tag them in the posts if they'd like.
 
 ---
@@ -83,7 +83,26 @@ Me chama no direct ou clica no link da bio para ver minha disponibilidade.
 
 ---
 
+## 6. `06-portraits-gaby/`: portrait session carousel (4 slides)
+
+Upload the four images in order as a single carousel post: `1-cover`, `2-pair`, `3-single`, `4-close`.
+
+**EN**
+Simply herself. ✨
+A golden-hour portrait session with Gaby: a gazebo, a few old trees and a lot of laughing in between.
+Portraits don't need a reason: a new chapter, a graduation, a new job, or just because. Message me to book yours. 🤍
+
+**PT**
+Simplesmente ela. ✨
+Um ensaio no fim de tarde com a Gaby: um coreto, algumas árvores antigas e muita risada no meio.
+Ensaio não precisa de motivo: uma nova fase, uma formatura, um emprego novo, ou só porque sim. Me chama para agendar o seu. 🤍
+
+`#ensaiofotografico #ensaiofeminino #portraitphotography #portraitsession #goldenhour #retrato #fotografa #naturallight`
+
+---
+
 ### Posting tips
+- Tag Gaby in post 6 if she'd like to be tagged.
 - Post 1 first, as the introduction. Then alternate wedding and maternity posts, about 2–3 a week.
 - Location: add a location tag or local hashtag per post when it fits (for example, where that shoot took place or the area Bia wants to reach). Leave it off when it doesn't.
 - The tip in post 3 that maternity sessions are best booked at 28–34 weeks is a common guideline. Edit it if Bia works differently.
