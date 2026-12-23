@@ -1,7 +1,7 @@
 # Instagram posts for Bia Lisboa Photography
 
 Five posts, 1080 × 1350 (Instagram's 4:5 portrait size). Each caption comes in English and Portuguese, so Bia can post either one or both.
-Before posting, check that the families in the photos are happy to be shared, and tag them only if they agree.
+The families in these photos have given permission for them to be shared. Tag them in the posts if they'd like.
 
 ---
 
@@ -85,5 +85,5 @@ Me chama no direct ou clica no link da bio para ver minha disponibilidade.
 
 ### Posting tips
 - Post 1 first, as the introduction. Then alternate wedding and maternity posts, about 2–3 a week.
-- Add Bia's city to the hashtags (for example `#[city]photographer`). Local tags bring in clients nearby.
+- Location: add a location tag or local hashtag per post when it fits (for example, where that shoot took place or the area Bia wants to reach). Leave it off when it doesn't.
 - The tip in post 3 that maternity sessions are best booked at 28–34 weeks is a common guideline. Edit it if Bia works differently.
