@@ -1,6 +1,6 @@
 # Instagram posts for Bia Lisboa Photography
 
-Six posts, 1080 × 1350 (Instagram's 4:5 portrait size). Each caption comes in English and Portuguese, so Bia can post either one or both.
+Seven posts, 1080 × 1350 (Instagram's 4:5 portrait size). Each caption comes in English and Portuguese, so Bia can post either one or both.
 The families in these photos have given permission for them to be shared. Tag them in the posts if they'd like.
 
 ---
@@ -101,8 +101,26 @@ Ensaio não precisa de motivo: uma nova fase, uma formatura, um emprego novo, ou
 
 ---
 
+## 7. `07-family-sandra-diego/`: family session carousel (4 slides)
+
+Upload the four images in order as a single carousel post: `1-cover`, `2-pair`, `3-single`, `4-close`.
+
+**EN**
+Together, just as you are. 🤍
+A family session by the pond with Sandra, Diego and their little one: picnic blankets, flowers everywhere and plenty of laughs.
+Family sessions are relaxed and easy, kids included. Message me to book yours.
+
+**PT**
+Juntos, do jeitinho de vocês. 🤍
+Um ensaio em família à beira do lago com a Sandra, o Diego e o pequeno: toalha de piquenique, flores por todo lado e muita risada.
+Os ensaios em família são leves e tranquilos, com as crianças também. Me chama para agendar o seu.
+
+`#ensaiodefamilia #familia #familyphotography #familysession #familyphotographer #fotografadefamilia #momentosemfamilia #lifestylephotography`
+
+---
+
 ### Posting tips
-- Tag Gaby in post 6 if she'd like to be tagged.
+- Tag Gaby in post 6 and Sandra and Diego in post 7 if they'd like to be tagged.
 - Post 1 first, as the introduction. Then alternate wedding and maternity posts, about 2–3 a week.
 - Location: add a location tag or local hashtag per post when it fits (for example, where that shoot took place or the area Bia wants to reach). Leave it off when it doesn't.
 - The tip in post 3 that maternity sessions are best booked at 28–34 weeks is a common guideline. Edit it if Bia works differently.
