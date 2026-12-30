@@ -1,11 +1,12 @@
 // ===== Portfolio photos =====
 // Add or swap photos here. Put the files in the images/ folder.
 // category must match a filter button in index.html: weddings, maternity, portraits, family
+// position (optional) picks which part of a photo its tile shows, e.g. "0% 50%" for the left side
 // featured: true puts a photo in the "All" tab (keep it to one or two per category)
 const photos = [
   { src: "images/wedding-robe-twirl.jpg",     category: "weddings",  alt: "Bride twirling in a sheer white robe in her suite", featured: true },
   { src: "images/wedding-vows-letter.jpg",    category: "weddings",  alt: "Bride writing her vows while her hair is styled", featured: true },
-  { src: "images/wedding-makeup.jpg",         category: "weddings",  alt: "Bride doing her makeup at the vanity on the wedding morning" },
+  { src: "images/wedding-makeup-close.jpg",   category: "weddings",  position: "0% 50%",  alt: "Bride doing her makeup at the vanity on the wedding morning" },
   { src: "images/wedding-ring-pillow.jpg",    category: "weddings",  alt: "Bride tying the wedding rings onto a lace ring pillow" },
   { src: "images/wedding-kiss.jpg",           category: "weddings",  alt: "Groom kissing the bride's forehead under the trees" },
   { src: "images/portrait-laugh.jpg",         category: "portraits", alt: "Gaby laughing among green leaves", featured: true },
@@ -43,7 +44,7 @@ gallery.innerHTML = photos
   .map(
     (p, i) => `
     <figure class="gallery-item" data-category="${p.category}" data-featured="${p.featured ? "yes" : "no"}" data-index="${i}">
-      <img src="${p.src}" alt="${p.alt}" loading="lazy" />
+      <img src="${p.src}" alt="${p.alt}" loading="lazy"${p.position ? ` style="object-position: ${p.position}"` : ""} />
       <figcaption>${labels[p.category]}</figcaption>
     </figure>`
   )
