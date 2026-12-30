@@ -1,6 +1,6 @@
 # Instagram posts for Bia Lisboa Photography
 
-Seven posts, 1080 × 1350 (Instagram's 4:5 portrait size). Each caption comes in English and Portuguese, so Bia can post either one or both.
+Eight posts, 1080 × 1350 (Instagram's 4:5 portrait size). Each caption comes in English and Portuguese, so Bia can post either one or both.
 The families in these photos have given permission for them to be shared. Tag them in the posts if they'd like.
 
 ---
