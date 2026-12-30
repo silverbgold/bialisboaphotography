@@ -14,3 +14,5 @@ A static, single-page portfolio site: plain HTML, CSS and JavaScript, with no bu
 - **Text:** edit the About and Services copy in `index.html`.
 
 To view it locally, open `index.html` in a browser. To publish it, any static host works (GitHub Pages, Netlify, etc.).
+
+When you change `script.js` or `styles.css`, also change the `?v=` number after their names in `index.html`, so browsers load the new version straight away.
