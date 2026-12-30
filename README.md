@@ -8,6 +8,7 @@ A static, single-page portfolio site: plain HTML, CSS and JavaScript, with no bu
 
 ## Customising
 - **Photos:** put your images in an `images/` folder and edit the `photos` list at the top of `script.js`.
+  In `script.js`, `featured: true` marks the photos shown in the "All" tab (one or two per category).
   The hero and About images are set in `index.html`.
 - **Contact:** email bialisboasiq@gmail.com (in `index.html` and `script.js`); Instagram @bialisboa.photo (in `index.html`).
 - **Text:** edit the About and Services copy in `index.html`.
