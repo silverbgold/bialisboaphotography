@@ -119,8 +119,26 @@ Os ensaios em família são leves e tranquilos, com as crianças também. Me cha
 
 ---
 
+## 8. `08-wedding-morning/`: bride getting ready carousel (4 slides)
+
+Upload the four images in order as a single carousel post: `1-cover`, `2-pair`, `3-single`, `4-close`.
+
+**EN**
+Before the I do. 🤍
+Laís's wedding morning: writing her vows, tying the rings to the pillow, and a last twirl before the dress.
+The getting-ready hours hold some of the sweetest moments of the day. Message me to book your wedding.
+
+**PT**
+Antes do sim. 🤍
+A manhã do casamento da Laís: escrevendo os votos, amarrando as alianças na almofada e um último giro antes do vestido.
+As horas de preparação guardam alguns dos momentos mais lindos do dia. Me chama para agendar o seu casamento.
+
+`#makingofnoiva #diadanoiva #casamento #noiva #weddingmorning #bridalprep #weddingphotography #fotografadecasamento`
+
+---
+
 ### Posting tips
-- Tag Gaby in post 6 and Sandra and Diego in post 7 if they'd like to be tagged.
+- Tag Gaby in post 6, Sandra and Diego in post 7, and Laís in post 8 if they'd like to be tagged.
 - Post 1 first, as the introduction. Then alternate wedding and maternity posts, about 2–3 a week.
 - Location: add a location tag or local hashtag per post when it fits (for example, where that shoot took place or the area Bia wants to reach). Leave it off when it doesn't.
 - The tip in post 3 that maternity sessions are best booked at 28–34 weeks is a common guideline. Edit it if Bia works differently.
