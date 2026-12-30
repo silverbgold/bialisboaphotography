@@ -191,5 +191,17 @@
   </div>
 
   <script src="script.js?v=20261230012132"></script>
+  <script>
+    // Adds one to today's page-view total. No cookies, and nothing about the visitor is stored.
+    // The key is Supabase's public one; it can only call what the database allows.
+    if (location.hostname.endsWith("bialisboaphoto.com") && !navigator.webdriver) {
+      fetch("https://emvggzohvtokuvwzizdr.supabase.co/rest/v1/rpc/count_page_view", {
+        method: "POST",
+        keepalive: true,
+        headers: { "Content-Type": "application/json", apikey: "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImVtdmdnem9odnRva3V2d3ppemRyIiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTQ4NTEyNTIsImV4cCI6MjExMDQyNzI1Mn0.Cq-0k7XQrJFQD_cbNpXJfgThDooTz-bSCyWm-p9NCsc" },
+        body: JSON.stringify({ p_site: "bialisboaphoto.com" }),
+      }).catch(() => {});
+    }
+  </script>
 </body>
 </html>
