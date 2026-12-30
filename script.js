@@ -27,6 +27,10 @@ const photos = [
   { src: "images/wedding-arrival.jpg",        category: "weddings",  alt: "Bride arriving on the arm of her escort" },
   { src: "images/family-pond-couple.jpg",     category: "family",    alt: "Couple holding hands and smiling at each other by the pond" },
   { src: "images/portrait-glance.jpg",        category: "portraits", alt: "Gaby glancing over her shoulder on a gazebo bench" },
+  { src: "images/wedding-vows-letter.jpg",    category: "weddings",  alt: "Bride writing her vows while her hair is styled" },
+  { src: "images/wedding-makeup.jpg",         category: "weddings",  alt: "Bride doing her makeup at the vanity on the wedding morning" },
+  { src: "images/wedding-ring-pillow.jpg",    category: "weddings",  alt: "Bride tying the wedding rings onto a lace ring pillow" },
+  { src: "images/wedding-robe-twirl.jpg",     category: "weddings",  alt: "Bride twirling in a sheer white robe in her suite" },
   { src: "images/wedding-ring-bearer.jpg",    category: "weddings",  alt: "Little ring bearer carrying the ring pillow" },
   { src: "images/family-hand-in-hand.jpg",    category: "family",    alt: "Couple holding hands among the garden flowers" },
 ];
