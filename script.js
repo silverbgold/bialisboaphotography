@@ -3,7 +3,11 @@
 // category must match a filter button in index.html: weddings, maternity, portraits, family
 // featured: true puts a photo in the "All" tab (keep it to one or two per category)
 const photos = [
-  { src: "images/wedding-kiss.jpg",           category: "weddings",  alt: "Groom kissing the bride's forehead under the trees", featured: true },
+  { src: "images/wedding-robe-twirl.jpg",     category: "weddings",  alt: "Bride twirling in a sheer white robe in her suite", featured: true },
+  { src: "images/wedding-vows-letter.jpg",    category: "weddings",  alt: "Bride writing her vows while her hair is styled", featured: true },
+  { src: "images/wedding-makeup.jpg",         category: "weddings",  alt: "Bride doing her makeup at the vanity on the wedding morning" },
+  { src: "images/wedding-ring-pillow.jpg",    category: "weddings",  alt: "Bride tying the wedding rings onto a lace ring pillow" },
+  { src: "images/wedding-kiss.jpg",           category: "weddings",  alt: "Groom kissing the bride's forehead under the trees" },
   { src: "images/portrait-laugh.jpg",         category: "portraits", alt: "Gaby laughing among green leaves", featured: true },
   { src: "images/maternity-couple.jpg",       category: "maternity", alt: "Expecting couple embracing by the lake", featured: true },
   { src: "images/wedding-rings-exchange.jpg", category: "weddings",  alt: "Bride and groom exchanging rings at the altar" },
@@ -14,7 +18,7 @@ const photos = [
   { src: "images/maternity-heart.jpg",        category: "maternity", alt: "Hands forming a heart over the bump" },
   { src: "images/family-cheek-kiss.jpg",      category: "family",    alt: "Husband kissing his wife on the cheek beside the water", featured: true },
   { src: "images/portrait-tree-peek.jpg",     category: "portraits", alt: "Gaby peeking out from behind a tree trunk" },
-  { src: "images/wedding-rings.jpg",          category: "weddings",  alt: "Close-up of the couple's hands and gold wedding bands", featured: true },
+  { src: "images/wedding-rings.jpg",          category: "weddings",  alt: "Close-up of the couple's hands and gold wedding bands" },
   { src: "images/maternity-umbrella.jpg",     category: "maternity", alt: "Couple laughing under a clear umbrella by the lake", featured: true },
   { src: "images/family-picnic.jpg",          category: "family",    alt: "Parents and son sitting together on the grass among flowers" },
   { src: "images/portrait-bench.jpg",         category: "portraits", alt: "Gaby relaxed on a park bench, smiling at the camera", featured: true },
@@ -27,10 +31,6 @@ const photos = [
   { src: "images/wedding-arrival.jpg",        category: "weddings",  alt: "Bride arriving on the arm of her escort" },
   { src: "images/family-pond-couple.jpg",     category: "family",    alt: "Couple holding hands and smiling at each other by the pond" },
   { src: "images/portrait-glance.jpg",        category: "portraits", alt: "Gaby glancing over her shoulder on a gazebo bench" },
-  { src: "images/wedding-vows-letter.jpg",    category: "weddings",  alt: "Bride writing her vows while her hair is styled" },
-  { src: "images/wedding-makeup.jpg",         category: "weddings",  alt: "Bride doing her makeup at the vanity on the wedding morning" },
-  { src: "images/wedding-ring-pillow.jpg",    category: "weddings",  alt: "Bride tying the wedding rings onto a lace ring pillow" },
-  { src: "images/wedding-robe-twirl.jpg",     category: "weddings",  alt: "Bride twirling in a sheer white robe in her suite" },
   { src: "images/wedding-ring-bearer.jpg",    category: "weddings",  alt: "Little ring bearer carrying the ring pillow" },
   { src: "images/family-hand-in-hand.jpg",    category: "family",    alt: "Couple holding hands among the garden flowers" },
 ];
